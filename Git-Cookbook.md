@@ -1,3 +1,16 @@
+## Cancelling a change
+
+To revert an uncommitted change on some file (change is lost!):
+```
+git checkout <file to revert>
+```
+To revert to some former version of a file:
+```
+git checkout <commit hash> <file to revert>
+```
+
+To temporarily cancel a change and restore it later, use ``git stash`` (see below).
+
 ## Updating one's branch with commits pushed to branch master in the meantime
 
 Load the branch to update:
