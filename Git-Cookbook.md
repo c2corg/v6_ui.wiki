@@ -1,3 +1,25 @@
+## Creating a new branch
+
+When working on a new feature or a fix, it is recommended to create a dedicated branch instead of working in one's copy of the ``master`` branch.
+
+Make sure the ``master`` branch is up-to-date:
+```
+git pull
+```
+Create a new branch and switch to it:
+```
+git checkout -b <branch name>
+```
+After changes have been done, added/committed to the new branch, push the branch back to github:
+```
+git push origin <branch name>
+```
+Switching to some other branch (eg. ``master``):
+```
+git checkout master
+git checkout <branch name>
+```
+
 ## Cancelling a change
 
 To revert an uncommitted change on some file (change is lost!):
