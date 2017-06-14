@@ -10,7 +10,12 @@ Create a new branch and switch to it:
 ```
 git checkout -b <branch name>
 ```
-After changes have been done, added/committed to the new branch, push the branch back to github:
+After changes have been done, added/committed to the new branch:
+```
+git add <changed files>
+git commit -m "<Description of the changes>"
+```
+push the branch back to github:
 ```
 git push origin <branch name>
 ```
