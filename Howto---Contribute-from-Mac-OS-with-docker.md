@@ -20,6 +20,10 @@ cd ~/workspace/v6_ui
 docker-compose up
 ```
 
+## Browse from http://localhost:6553/
+
+![](https://user-images.githubusercontent.com/1516110/32844813-8aaa27ea-ca23-11e7-86a6-96933f4e7d4d.png)
+
 ## Fork https://github.com/c2corg/v6_ui
 
 ![](https://user-images.githubusercontent.com/1516110/32844251-30601dae-ca22-11e7-85af-701dff7ef13c.png)
