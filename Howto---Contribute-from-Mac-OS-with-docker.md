@@ -1,9 +1,19 @@
 # Howto - Contribute from Mac OS with docker
 
+This tutorial is written for Mac OS X but can be adapted for other plateforms.
 ### Install Docker for mac
 
 Download .dmg file from [https://store.docker.com/editions/community/docker-ce-desktop-mac](https://store.docker.com/editions/community/docker-ce-desktop-mac)
 Install it :)
+
+Docker installer is available for other platforms as well:
+* [Windows](https://store.docker.com/editions/community/docker-ce-desktop-windows)
+* [Ubuntu](https://store.docker.com/editions/community/docker-ce-server-ubuntu)
+* [Debian](https://store.docker.com/editions/community/docker-ce-server-debian)
+* [CentOS](https://store.docker.com/editions/community/docker-ce-server-centos)
+* [Fedora](https://store.docker.com/editions/community/docker-ce-server-fedora)
+
+If you're running Ubuntu or Debian you may also skip Docker and install the UI directly in your system by following the instuctions at https://github.com/c2corg/v6_ui#requirements
 
 ### Clone v6_ui somewhere
 
@@ -18,6 +28,31 @@ cd v6_ui
 ```bash
 cd ~/workspace/v6_ui
 docker-compose up
+```
+
+### Updating the code and containers
+
+If you already have installed the UI formerly, you may have to update the code and/or the Docker container:
+
+```bash
+cd ~/workspace/v6_ui
+git pull
+docker pull c2corg/v6_ui:dev_environment
+```
+
+### Running commands inside the Docker container
+
+```bash
+cd ~/workspace/v6_ui
+docker-compose exec ui bash
+# Then to build the CSS:
+make less
+# Or the JS
+make build
+# Or run the unit tests
+make check
+# The list of available makefile targets is available using
+make help
 ```
 
 ### Browse from http://localhost:6553/
