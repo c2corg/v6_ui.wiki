@@ -97,7 +97,7 @@ If you're working on a branch that needs a new package, `docker-compose up` will
 
 * Checkout master branch
 * Add your package into requirements.txt
-* `docker pull c2corg/v6_ui:dev_environment`
+* `docker-compose exec ui bash`
 * `make upgrage`
 * Remove your package from requirements.txt
 * checkout your branch
