@@ -1,19 +1,16 @@
-# Howto - Contribute from Mac OS with docker
+# Howto - Contribute
 
-This tutorial is written for Mac OS X but can be adapted for other plateforms.
-### Install Docker for mac
+### Install Docker
 
-Download .dmg file from [https://store.docker.com/editions/community/docker-ce-desktop-mac](https://store.docker.com/editions/community/docker-ce-desktop-mac)
-Install it :)
-
-Docker installer is available for other platforms as well:
+Docker installer is available for many platforms, installation is straghtforward and well documented on https://docs.docker.com/:
+* [MacOS](https://store.docker.com/editions/community/docker-ce-desktop-mac)
 * [Windows](https://store.docker.com/editions/community/docker-ce-desktop-windows)
 * [Ubuntu](https://store.docker.com/editions/community/docker-ce-server-ubuntu)
 * [Debian](https://store.docker.com/editions/community/docker-ce-server-debian)
 * [CentOS](https://store.docker.com/editions/community/docker-ce-server-centos)
 * [Fedora](https://store.docker.com/editions/community/docker-ce-server-fedora)
 
-If you're running Ubuntu or Debian you may also skip Docker and install the UI directly in your system by following the instuctions at https://github.com/c2corg/v6_ui#requirements
+(not recommended: if you're running Ubuntu or Debian you may also skip Docker and install the UI directly in your system by following the instuctions at https://github.com/c2corg/v6_ui#requirements)
 
 ### Clone v6_ui somewhere
 
