@@ -16,7 +16,7 @@ Docker installer is available for many platforms, installation is straghtforward
 
 ```bash
 cd ~/workspace
-git clone git@github.com:c2corg/v6_ui.git
+git clone https://github.com/c2corg/v6_ui.git
 cd v6_ui
 ```
 
