@@ -129,3 +129,41 @@ It is required to force the push:
 git push origin mybranch -f
 ```
 Be aware that a forced push will replace the former version of the branch on the remote repository. It is irreversible except if someone else still has a copy of the old branch.
+
+## Testing a branch from a fork
+
+(From https://davidwalsh.name/pull-down-pr/amp)
+
+Pulling down requests from new contributors requires some work in order to navigate to their fork, etc.
+
+There is an alias for easily pulling down requests:
+
+```
+git config --global --add alias.pr '!f() { git fetch -fu ${2:-upstream} refs/pull/$1/head:pr/$1 && git checkout pr/$1; }; f'
+
+git config --global --add alias.pr-clean '!git checkout master ; git for-each-ref refs/heads/pr/* --format="%(refname)" | while read ref ; do branch=${ref#refs/heads/} ; git branch -D $branch ; done' 
+```
+
+The first alias above, `git pr`, allows you to pull down a pull request by ID, creating an new branch for it:
+
+```
+$ git pr 4862
+From https://github.com/devtools-html/debugger.html
+* [new ref] refs/pull/4862/head -> pr/4862 Switched to branch 'pr/4862'
+
+$
+```
+
+The second alias, `git pr-clean`, deletes all branches created with git pr:
+
+```
+$ git pr-clean
+Switched to branch 'master'
+Your branch is ahead of 'origin/master' by 190 commits.
+ (use "git push" to publish your local commits)
+husky > npm run -s postcheckout (node v8.5.0)
+
+Deleted branch pr/4862 (was 10fe5049).
+$
+
+Note: You must have a remote called `upstream` which points to the upstream repo.
