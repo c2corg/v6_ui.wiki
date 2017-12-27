@@ -23,7 +23,6 @@ cd v6_ui
 ### Get the containers up !
 
 ```bash
-cd ~/workspace/v6_ui
 docker-compose up
 ```
 
