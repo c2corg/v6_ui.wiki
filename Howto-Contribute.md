@@ -104,7 +104,10 @@ If you're working on a branch that needs a new package, `docker-compose up` will
 
 On docker-compose up, you may have this message : 
 
-`ui_1  | make: *** No rule to make target 'c2corg_ui/static/lib/angular-bootstrap/ui-bootstrap-custom-1.3.2.min.js', needed by 'c2corg_ui/static/build/deps.js'.  Stop.`
-`v6ui_ui_1 exited with code 2`
+
+```bash
+ui_1  | make: *** No rule to make target 'c2corg_ui/static/lib/angular-bootstrap/ui-bootstrap-custom-1.3.2.min.js', needed by 'c2corg_ui/static/build/deps.js'.  Stop.`
+v6ui_ui_1 exited with code 2`
+```
 
 ... Solution to come
