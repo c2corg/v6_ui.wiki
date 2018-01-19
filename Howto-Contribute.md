@@ -108,7 +108,12 @@ On `docker-compose up`, you may have this message :
 ui_1  | make: *** No rule to make target 'c2corg_ui/static/lib/angular-bootstrap/ui-bootstrap-custom-1.3.2.min.js', needed by 'c2corg_ui/static/build/deps.js'.  Stop.`
 v6ui_ui_1 exited with code 2`
 ```
-... Solution to come
+
+Try to update your docker environement : 
+
+```bash
+docker pull c2corg/v6_ui:dev_environment
+```
 
 ## Issue on `make build`
 
@@ -117,4 +122,5 @@ On `make build` inside docker command, you may have this message :
 ```bash
 ERR! compile in thread "main" java.lang.UnsupportedClassVersionError: com/google/javascript/jscomp/CommandLineRunner : Unsupported major.minor version 51.0
 ```
+
 ... Solution to come
