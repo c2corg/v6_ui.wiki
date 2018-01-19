@@ -100,7 +100,7 @@ If you're working on a branch that needs a new package, `docker-compose up` will
 * checkout your branch
 * `docker-compose up`
 
-## Issue XXX 
+## Issue on `docker-compose up` 
 
 On `docker-compose up`, you may have this message : 
 
