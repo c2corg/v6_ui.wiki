@@ -7,7 +7,7 @@ Welcome to the v6_ui wiki!
 
 ## Troubleshooting
 
-* Issues when you're trying to contribute ?
+* [Issues when you're trying to contribute ?](https://github.com/c2corg/v6_ui/wiki/Contribution-troubleshooting)
 * [Problem with production?](https://github.com/c2corg/v6_ui/wiki/Production-troubleshooting)
 
 ## Recipes
