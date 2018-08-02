@@ -2,6 +2,7 @@
 
 * Windows 10 Pro/Enterprise 64 bits, or Mac
 * Docker, installation is straghtforward and well documented on [docker store](https://store.docker.com/search?offering=community&type=edition).
+* Git ([Windows](https://git-scm.com/download/win), [Mac](https://git-scm.com/download/mac))
 
 ## Clone v6_ui somewhere
 
