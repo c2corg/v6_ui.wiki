@@ -26,16 +26,6 @@ cd v6_ui
 docker-compose up
 ```
 
-### Updating the code and containers
-
-If you already have installed the UI formerly, you may have to update the code and/or the Docker container:
-
-```bash
-cd ~/workspace/v6_ui
-git pull
-docker pull c2corg/v6_ui:dev_environment
-```
-
 ### Running commands inside the Docker container
 
 ```bash
