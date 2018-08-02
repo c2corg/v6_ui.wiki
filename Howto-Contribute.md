@@ -88,17 +88,7 @@ git push myfork my_awesome_branch_for_a_great_feature
 ![](https://user-images.githubusercontent.com/1516110/32844573-13e98696-ca23-11e7-95c7-c36facc7f45a.png)
 
 # Troubleshooting
-## Issue with new dependency
 
-If you're working on a branch that needs a new package, `docker-compose up` will fail. Here is the workaround (not yet tested): 
-
-* Checkout master branch
-* Add your package into requirements.txt
-* `docker-compose exec ui bash`
-* `make upgrade`
-* Remove your package from requirements.txt
-* checkout your branch
-* `docker-compose up`
 
 ## Issue on `docker-compose up` 
 
