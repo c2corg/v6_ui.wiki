@@ -2,7 +2,7 @@ Welcome to the v6_ui wiki!
 
 ## Contribute
 
-* [Contribute on Linux](https://github.com/c2corg/v6_ui/wiki/Howto-Contribute-on-Linux)
+* [Contribute on Linux](https://github.com/c2corg/v6_ui/wiki/Contributing-with-Linux)
 * [Contribute on Windows or Mac](https://github.com/c2corg/v6_ui/wiki/Howto-Contribute-on-Windows-or-Mac)
 
 ## Troubleshooting
