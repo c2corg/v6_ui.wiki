@@ -15,7 +15,7 @@ Welcome to the v6_ui wiki!
 * [Git recipes](https://github.com/c2corg/v6_ui/wiki/Git-Cookbook)
 * Pull request
 * Add angular dependancy
-* Add python dependancy
+* [Add python dependancy](https://github.com/c2corg/v6_ui/wiki/Add-a-python-dependancy)
 
 
 
