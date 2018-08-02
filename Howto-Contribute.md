@@ -1,30 +1,5 @@
 # Howto - Contribute
 
-### Install Docker
-
-Docker installer is available for many platforms, installation is straghtforward and well documented on https://docs.docker.com/:
-* [MacOS](https://store.docker.com/editions/community/docker-ce-desktop-mac)
-* [Windows](https://store.docker.com/editions/community/docker-ce-desktop-windows)
-* [Ubuntu](https://store.docker.com/editions/community/docker-ce-server-ubuntu)
-* [Debian](https://store.docker.com/editions/community/docker-ce-server-debian)
-* [CentOS](https://store.docker.com/editions/community/docker-ce-server-centos)
-* [Fedora](https://store.docker.com/editions/community/docker-ce-server-fedora)
-
-(not recommended: if you're running Ubuntu or Debian you may also skip Docker and install the UI directly in your system by following the instuctions at https://github.com/c2corg/v6_ui#requirements)
-
-### Clone v6_ui somewhere
-
-```bash
-cd ~/workspace
-git clone https://github.com/c2corg/v6_ui.git
-cd v6_ui
-```
-
-### Get the containers up !
-
-```bash
-docker-compose up
-```
 
 ### Running commands inside the Docker container
 
@@ -76,31 +51,3 @@ git push myfork my_awesome_branch_for_a_great_feature
 ### And open a pull request
 
 ![](https://user-images.githubusercontent.com/1516110/32844573-13e98696-ca23-11e7-95c7-c36facc7f45a.png)
-
-# Troubleshooting
-
-
-## Issue on `docker-compose up` 
-
-On `docker-compose up`, you may have this message : 
-
-```bash
-ui_1  | make: *** No rule to make target 'c2corg_ui/static/lib/angular-bootstrap/ui-bootstrap-custom-1.3.2.min.js', needed by 'c2corg_ui/static/build/deps.js'.  Stop.`
-v6ui_ui_1 exited with code 2`
-```
-
-Try to update your docker environement : 
-
-```bash
-docker pull c2corg/v6_ui:dev_environment
-```
-
-## Issue on `make build`
-
-On `make build` inside docker command, you may have this message : 
-
-```bash
-ERR! compile in thread "main" java.lang.UnsupportedClassVersionError: com/google/javascript/jscomp/CommandLineRunner : Unsupported major.minor version 51.0
-```
-
-... Solution to come
