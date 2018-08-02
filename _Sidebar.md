@@ -7,7 +7,7 @@
   * [Production issues](https://github.com/c2corg/v6_ui/wiki/Production-troubleshooting)
 * Recipes
   * [Git](https://github.com/c2corg/v6_ui/wiki/Git-Cookbook)
-  * [Code, commit, push and PR](https://github.com/c2corg/v6_ui/wiki/First-feature)
+  * [Code, commit & PR](https://github.com/c2corg/v6_ui/wiki/First-feature)
   * [Angular dependency](https://github.com/c2corg/v6_ui/wiki/Add-an-Angular-dependancy)
   * [Python dependency](https://github.com/c2corg/v6_ui/wiki/Add-a-python-dependancy)
 * Misc docs
