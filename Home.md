@@ -14,8 +14,11 @@ Welcome to the v6_ui wiki!
 
 * [Git recipes](https://github.com/c2corg/v6_ui/wiki/Git-Cookbook)
 * [Code your first feature](https://github.com/c2corg/v6_ui/wiki/First-feature)
-* Add angular dependancy
-* [Add python dependancy](https://github.com/c2corg/v6_ui/wiki/Add-a-python-dependancy)
+* [Add an Angular dependancy](https://github.com/c2corg/v6_ui/wiki/Add-an-Angular-dependancy)
+* [Add a Python dependancy](https://github.com/c2corg/v6_ui/wiki/Add-a-python-dependancy)
 
+## Misc docs
 
+* [Make commands](https://github.com/c2corg/v6_ui/wiki/Make-commands)
+* [Snyk](https://github.com/c2corg/v6_ui/wiki/Snyk)
 
