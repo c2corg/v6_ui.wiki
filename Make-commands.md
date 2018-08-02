@@ -16,6 +16,9 @@ make build
 # Run the unit tests
 make check
 
+# Serve
+make -f config/{user} serve
+
 # The list of available makefile targets is available using
 make help
 ```
