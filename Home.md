@@ -13,7 +13,7 @@ Welcome to the v6_ui wiki!
 ## Recipes
 
 * [Git recipes](https://github.com/c2corg/v6_ui/wiki/Git-Cookbook)
-* Pull request
+* [Code your first feature](https://github.com/c2corg/v6_ui/wiki/First-feature)
 * Add angular dependancy
 * [Add python dependancy](https://github.com/c2corg/v6_ui/wiki/Add-a-python-dependancy)
 
