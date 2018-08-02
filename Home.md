@@ -20,5 +20,6 @@ Welcome to the v6_ui wiki!
 ## Misc docs
 
 * [Make commands](https://github.com/c2corg/v6_ui/wiki/Make-commands)
+* [Run unit tests](https://github.com/c2corg/v6_ui/wiki/Run-tests)
 * [Snyk](https://github.com/c2corg/v6_ui/wiki/Snyk)
 
